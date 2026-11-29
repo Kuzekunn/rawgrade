@@ -1,0 +1,26 @@
+# Gradle / Android Studio
+.gradle/
+.kotlin/
+build/
+app/.cxx/
+.idea/
+*.iml
+captures/
+local.properties
+
+# Signing material — never commit
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# libjxl source and build output (fetched/built by third_party/build_jxl.sh)
+third_party/libjxl/
+third_party/jxl-build/
+third_party/jxl-out/
+
+# Misc
+*.apk
+*.aab
+*.log
+.DS_Store

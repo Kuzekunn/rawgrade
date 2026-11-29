@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- three overlapping aperture discs: R, G, B -->
+    <path android:fillColor="#CCFF5A4E" android:pathData="M46,44m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0"/>
+    <path android:fillColor="#CC5AD26E" android:pathData="M62,44m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0"/>
+    <path android:fillColor="#CC4E8CFF" android:pathData="M54,58m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0"/>
+</vector>
